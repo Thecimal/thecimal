@@ -4,10 +4,7 @@
   <b>I build tools that connect personal health data to AI assistants — privately, on your own machine.</b>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Thecimal?tab=followers"><img src="https://img.shields.io/github/followers/Thecimal?style=social" alt="Followers"></a>
-  <a href="https://github.com/Thecimal/quantified-self-mcp"><img src="https://img.shields.io/github/stars/Thecimal/quantified-self-mcp?style=social" alt="Stars"></a>
-</p>
+
 
 ---
 
@@ -48,12 +45,7 @@ quantified-self-mcp
 - 📚 Interested in: MCP, local-first AI, quantified self, health data privacy
 - 💬 Ask me about: building MCP servers, importing wearable data, Python packaging
 
-## 📊 GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Thecimal&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thecimal&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
-</p>
 
 ## 🤝 Let's connect
 
